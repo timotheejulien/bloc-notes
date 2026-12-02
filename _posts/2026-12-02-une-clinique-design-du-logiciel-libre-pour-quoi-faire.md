@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Une clinique design du logiciel libre ? Mais pour quoi faire ?"
+title: "Une clinique design du logiciel libre ? Mais pour quoi faire ?"
 link: https://www.24joursdeweb.fr/2026/une-clinique-design-du-logiciel-libre-pour-quoi-faire
 author: "Émilie Nguyen Van Yen et Nathalie Rosenberg"
 published_date: "02/12/2026"
